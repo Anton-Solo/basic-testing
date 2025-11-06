@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`generateLinkedList should generate empty linked list from empty array 1`] = `
+{
+  "next": null,
+  "value": null,
+}
+`;
+
+exports[`generateLinkedList should generate linked list from values 2 1`] = `
+{
+  "next": {
+    "next": {
+      "next": {
+        "next": {
+          "next": null,
+          "value": null,
+        },
+        "value": "d",
+      },
+      "value": "c",
+    },
+    "value": "b",
+  },
+  "value": "a",
+}
+`;
+
+exports[`generateLinkedList should generate linked list with single element 1`] = `
+{
+  "next": {
+    "next": null,
+    "value": null,
+  },
+  "value": 42,
+}
+`;
